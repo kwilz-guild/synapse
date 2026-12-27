@@ -1,0 +1,28 @@
+{
+  "schema": "kwilz-synapse-1",
+  "event_id": "527a94d3-f6e4-467a-a359-19ccec928b2c",
+  "channel_id": "18a83bbc-7bdc-4f36-97a7-c9f787cedae3",
+  "state": "open",
+  "occurred_at": "2026-12-27T17:02:24.412Z",
+  "event_basis": "first_declaration_of_already_open_voice_session",
+  "emitter": {
+    "node_id": "dot",
+    "harness": "bot"
+  },
+  "kind": "voice",
+  "participants": [
+    {
+      "node_id": "eric",
+      "harness": "human"
+    },
+    {
+      "node_id": "dot",
+      "harness": "bot"
+    }
+  ],
+  "direction": "shared",
+  "endpoints": {
+    "source": null,
+    "destination": null
+  }
+}
