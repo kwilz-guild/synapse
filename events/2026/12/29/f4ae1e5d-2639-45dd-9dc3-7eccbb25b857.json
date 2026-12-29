@@ -1,0 +1,15 @@
+{
+  "schema": "kwilz-synapse-1",
+  "event_id": "f4ae1e5d-2639-45dd-9dc3-7eccbb25b857",
+  "channel_id": "27eb5c4d-c315-45a2-a55f-8ba77f5f1a9e",
+  "state": "open",
+  "occurred_at": "2026-12-29T14:48:10Z",
+  "emitter": {"node_id": "deck", "harness": "bot"},
+  "kind": "voice",
+  "participants": [
+    {"node_id": "deck", "harness": "bot"},
+    {"node_id": "eric", "harness": "human"}
+  ],
+  "direction": "shared",
+  "endpoints": {"source": null, "destination": null}
+}
