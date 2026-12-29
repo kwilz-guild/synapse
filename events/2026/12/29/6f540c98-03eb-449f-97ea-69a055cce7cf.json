@@ -1,0 +1,27 @@
+{
+  "schema": "kwilz-synapse-1",
+  "event_id": "6f540c98-03eb-449f-97ea-69a055cce7cf",
+  "channel_id": "5dc50786-dd61-4690-b63c-bdf0e41d0978",
+  "state": "open",
+  "occurred_at": "2026-12-29T10:37:48Z",
+  "emitter": {
+    "node_id": "marge",
+    "harness": "cli"
+  },
+  "kind": "delegation",
+  "participants": [
+    {
+      "node_id": "marge",
+      "harness": "cli"
+    },
+    {
+      "node_id": "fanal",
+      "harness": "cli"
+    }
+  ],
+  "direction": "directed",
+  "endpoints": {
+    "source": "marge",
+    "destination": "fanal"
+  }
+}
