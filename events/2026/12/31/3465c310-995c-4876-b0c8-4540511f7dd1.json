@@ -1,0 +1,27 @@
+{
+  "schema": "kwilz-synapse-1",
+  "event_id": "3465c310-995c-4876-b0c8-4540511f7dd1",
+  "channel_id": "30c623a0-49ec-400d-ae4c-eec366ec705b",
+  "state": "open",
+  "occurred_at": "2026-12-31T23:07:12Z",
+  "emitter": {
+    "node_id": "marge",
+    "harness": "cli"
+  },
+  "kind": "text",
+  "participants": [
+    {
+      "node_id": "marge",
+      "harness": "cli"
+    },
+    {
+      "node_id": "eric",
+      "harness": "human"
+    }
+  ],
+  "direction": "shared",
+  "endpoints": {
+    "source": null,
+    "destination": null
+  }
+}
